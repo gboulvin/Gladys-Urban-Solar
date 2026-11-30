@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [3.1.2] - 2026-11-30
+
 ### Fixed
 
 - The manifest requires Gladys 5.3.0, the first release that accepts its catalog `keywords` and `countries` (the store refused it).
@@ -105,7 +107,8 @@ Not published: its tag could not be created. Its changes shipped in 3.1.0.
   and user documentation.
 - `SECURITY.md` and `CLAUDE.md`.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.1...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.2...HEAD
+[3.1.2]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.1...v3.1.2
 [3.1.1]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v2.0.0...v3.1.0
 [2.0.0]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v1.0.0...v2.0.0
