@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- The manifest requires Gladys 5.3.0, the first release that accepts its catalog `keywords` and `countries` (the store refused it).
+
 ## [3.1.1] - 2026-11-27
 
 ### Fixed

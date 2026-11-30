@@ -35,7 +35,7 @@ n'est utilisé.
 
 ## Prérequis
 
-- Gladys Assistant 5.2 ou plus récent.
+- Gladys Assistant 5.3 ou plus récent.
 - Source « Appareils Gladys » : un ou deux appareils qui exposent un **index
   cumulé** (en kWh ou en Wh) de l'énergie soutirée et de l'énergie injectée.
   Une puissance (W) ou une consommation journalière ne conviennent pas.

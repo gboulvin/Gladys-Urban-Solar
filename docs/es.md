@@ -31,7 +31,7 @@ queda en local: no se usa ningún servicio en la nube.
 
 ## Requisitos
 
-- Gladys Assistant 5.2 o posterior.
+- Gladys Assistant 5.3 o posterior.
 - Fuente «Dispositivos Gladys»: uno o dos dispositivos con un **índice
   acumulado** (en kWh o Wh) de la energía consumida y de la inyectada. Una
   potencia (W) o un consumo diario no sirven.

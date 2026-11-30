@@ -47,7 +47,7 @@ version 3. The ledger is saved in `/data/virtual-battery.json`.
 | Dashboard widgets | `virtual_battery`, `energy_balance`                                  | [`src/widgets.js`](src/widgets.js) |
 | Languages         | English, French, German, Spanish (manifest, messages, widgets, docs) | [`src/i18n.js`](src/i18n.js)       |
 
-Requires **Gladys ≥ 5.2.0** (energy contract template).
+Requires **Gladys ≥ 5.3.0** (catalog keywords and countries; the energy contract template needs 5.2.0).
 
 ## Tariffs: the Urban Solar energy contract
 

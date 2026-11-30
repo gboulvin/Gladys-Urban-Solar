@@ -31,7 +31,7 @@ is used.
 
 ## Prerequisites
 
-- Gladys Assistant 5.2 or later.
+- Gladys Assistant 5.3 or later.
 - "Gladys devices" source: one or two devices exposing a **cumulative
   index** (in kWh or Wh) of the imported and of the exported energy. A power
   (W) or a daily consumption will not do.
