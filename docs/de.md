@@ -33,7 +33,7 @@ verlieren nichts. Alles bleibt lokal: Es wird kein Cloud-Dienst genutzt.
 
 ## Voraussetzungen
 
-- Gladys Assistant 5.2 oder neuer.
+- Gladys Assistant 5.3 oder neuer.
 - Quelle „Gladys-Geräte“: ein oder zwei Geräte mit einem **kumulierten
   Zählerstand** (in kWh oder Wh) für Bezug und Einspeisung. Eine Leistung (W)
   oder ein Tagesverbrauch eignen sich nicht.

@@ -102,6 +102,7 @@ test/helpers.js        fake network (Shelly), memory store, clock
   in `CHANGELOG.md`. Never write a version heading: the Release workflow does.
 - **Manifest.** Texts are multi-language objects, the catalog `description`
   holds 10 to 100 characters per language, widget labels 3 to 30.
-  `gladys_version` stays `>=5.2.0` (`energy_contracts`).
+  `gladys_version` stays `>=5.3.0` (`keywords`, `countries`; `energy_contracts`
+  needs 5.2.0).
 - **Style.** Prettier formats, ESLint catches mistakes. Comments explain why,
   in English. Tests never touch the network.
