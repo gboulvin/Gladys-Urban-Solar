@@ -4,10 +4,26 @@
 // computed in UTC would close the day at 1 or 2 a.m.
 // -----------------------------------------------------------------------------
 
+// Each Intl.DateTimeFormat holds native memory the GC does not see: build one
+// per locale and options, then reuse it. An invalid time zone still throws,
+// and is not cached.
+const formatters = new Map();
+
+/** Shared `Intl.DateTimeFormat` for `locale` and `options`, built once. */
+export function dateTimeFormat(locale, options) {
+  const key = `${locale}|${JSON.stringify(options)}`;
+  let formatter = formatters.get(key);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat(locale, options);
+    formatters.set(key, formatter);
+  }
+  return formatter;
+}
+
 /** `YYYY-MM-DD` of `date` in `timeZone`. */
 export function localDay(date, timeZone) {
   // en-CA formats as YYYY-MM-DD.
-  return new Intl.DateTimeFormat('en-CA', {
+  return dateTimeFormat('en-CA', {
     timeZone,
     year: 'numeric',
     month: '2-digit',

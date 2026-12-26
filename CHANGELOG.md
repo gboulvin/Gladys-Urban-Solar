@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- Memory growth: date formatters are now built once and reused instead of at every call.
+
 ## [3.1.3] - 2026-12-24
 
 ### Security
