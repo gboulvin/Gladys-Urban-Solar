@@ -5,6 +5,7 @@
 
 import { createLogger } from '@gladysassistant/integration-sdk';
 import { DATA_SOURCES, isSourceConfigured } from './config.js';
+import { dateTimeFormat } from './dates.js';
 import { LANGUAGES, t } from './i18n.js';
 import { readShelly } from './sources/shelly.js';
 
@@ -24,7 +25,7 @@ export function joinMessages(messages) {
 /** `2026-11-25 14:05` in `timeZone`: readable in every language. */
 function formatDateTime(iso, timeZone) {
   const parts = Object.fromEntries(
-    new Intl.DateTimeFormat('en-CA', {
+    dateTimeFormat('en-CA', {
       timeZone,
       year: 'numeric',
       month: '2-digit',

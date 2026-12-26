@@ -24,6 +24,7 @@ import {
   WIDGET_TEXT_VARIANTS,
 } from '@gladysassistant/integration-sdk';
 import { BATTERY_STATES } from './battery.js';
+import { dateTimeFormat } from './dates.js';
 import { BATTERY_FEATURES, batteryFeatureId } from './devices/index.js';
 import { MAX_STOCK_KWH } from './engine.js';
 import { t } from './i18n.js';
@@ -99,7 +100,7 @@ function tariffRow(rates) {
 function formatDateTime(iso, timeZone) {
   if (!iso) return t('w_never');
   const parts = Object.fromEntries(
-    new Intl.DateTimeFormat('en-CA', {
+    dateTimeFormat('en-CA', {
       timeZone,
       year: 'numeric',
       month: '2-digit',
