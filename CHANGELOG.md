@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [3.1.4] - 2026-12-26
+
 ### Security
 
 - Runtime dependency `ws` updated to 8.23.4 (GHSA-37g9-w4hg-h9qr: memory exhaustion through unbounded automatic pong replies).
@@ -121,7 +123,8 @@ Not published: its tag could not be created. Its changes shipped in 3.1.0.
   and user documentation.
 - `SECURITY.md` and `CLAUDE.md`.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.3...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.4...HEAD
+[3.1.4]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.3...v3.1.4
 [3.1.3]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.2...v3.1.3
 [3.1.2]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.1...v3.1.2
 [3.1.1]: https://github.com/gboulvin/Gladys-Urban-Solar/compare/v3.1.0...v3.1.1
